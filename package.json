@@ -1,0 +1,12 @@
+{
+  "name": "egypt-post-tracker-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard to track Egypt Post shipments with automatic background checks.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js"
+  }
+}

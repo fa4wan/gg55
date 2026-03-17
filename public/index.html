@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة تتبع شحنات البريد المصري</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <h1>لوحة تتبع الشحنات</h1>
+        <p>
+          ضيف الأكواد مرة واحدة، وسيستم التتبع هيشيّك تلقائي كل 5 دقايق ويبلغك عند أي حركة جديدة.
+        </p>
+      </section>
+
+      <section class="controls card">
+        <form id="add-form" class="add-form">
+          <input id="barcode-input" type="text" placeholder="اكتب باركود الشحنة مثال: ENO42145579EG" required />
+          <button type="submit">إضافة شحنة</button>
+        </form>
+        <div class="buttons-row">
+          <button id="notifications-btn" class="secondary">تفعيل الإشعارات</button>
+          <button id="refresh-btn" class="secondary">تحديث الآن</button>
+        </div>
+        <p id="status-line">جاهز.</p>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>الشحنات المتابعة</h2>
+          <span id="orders-count">0</span>
+        </div>
+        <div id="orders-list" class="orders-list"></div>
+      </section>
+    </main>
+
+    <template id="order-template">
+      <article class="order-item">
+        <header>
+          <div>
+            <h3 class="barcode"></h3>
+            <p class="meta"></p>
+          </div>
+          <button class="danger delete-btn">حذف</button>
+        </header>
+        <div class="grid">
+          <div>
+            <span class="label">المرحلة الحالية</span>
+            <p class="step"></p>
+          </div>
+          <div>
+            <span class="label">الحالة الرئيسية</span>
+            <p class="main-status"></p>
+          </div>
+          <div>
+            <span class="label">آخر تحديث تفصيلي</span>
+            <p class="item-status"></p>
+          </div>
+          <div>
+            <span class="label">المكان</span>
+            <p class="location"></p>
+          </div>
+          <div>
+            <span class="label">آخر فحص</span>
+            <p class="checked"></p>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
